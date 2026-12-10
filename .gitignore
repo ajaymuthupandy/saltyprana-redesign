@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+qa/
+
+# a-eweb
+qa/
+qa-live/
+audit/
+assets-original/
+*.log

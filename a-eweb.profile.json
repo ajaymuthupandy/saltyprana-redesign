@@ -1,0 +1,18 @@
+{
+  "site": "saltyprana",
+  "originalUrl": "https://saltyprana.com",
+  "originalDomain": "saltyprana.com",
+  "siteType": "single-page",
+  "industry": "yoga teacher training / retreat centre",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Harlow", "allowed": ["Harlow"], "maxFamilies": 1 },
+  "colours": { "brand": ["#72593E", "#F8EFDA"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": { "maxSideMarginPx": 64, "maxSectionPaddingPx": 96, "maxFooterVh": 0.4, "footerFitsWithLastSection": true, "sectionsFitOneScreen": "single-page", "exemptSelectors": [] },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": true, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": { "primary": "Glassmorphism", "supporting": ["Coastal Minimalism", "3D / Spatial UI"], "layout": ["Full-Bleed Image Design", "Bento Grid"], "interaction": ["Scroll-Triggered Animation Design", "Micro-interaction-Driven UI"] },
+  "notes": ["2026-12-10: user asked for a follow-text effect on the hero title 'Salty Prana' ONLY (letters follow cursor). User rejected a separate cursor badge: apply effects only to the element they name", "2026-12-10: converted to single page with clip-path reveals on request", "User asked for image flip + glassmorphism, interactive 3D motion, menu landing exact"]
+}
